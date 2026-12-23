@@ -22,3 +22,6 @@ using Git and GitHub.
 This project demonstrates Git installation,
 repository management, branching, merging,
 merge conflict resolution, and GitHub collaboration.
+## Project Status
+
+The Git and GitHub mini-project activities are in progress.
