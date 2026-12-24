@@ -1,0 +1,46 @@
+[1mdiff --git a/README.md b/README.md[m
+[1mindex 559898f..fbda322 100644[m
+[1m--- a/README.md[m
+[1m+++ b/README.md[m
+[36m@@ -1,10 +1,12 @@[m
+ # Distributed Version Control Using Git & GitHub[m
+ [m
+ ## Introduction[m
+[32m+[m
+ This project demonstrates distributed version control[m
+ using Git and GitHub.[m
+ [m
+ ## Objectives[m
+[32m+[m
+ - Learn Git and GitHub.[m
+ - Create repositories.[m
+ - Work with branches.[m
+[36m@@ -12,18 +14,24 @@[m [musing Git and GitHub.[m
+ - Resolve merge conflicts.[m
+ [m
+ ## Tools Used[m
+[32m+[m
+ - Git[m
+ - GitHub[m
+ - Git Bash[m
+ - Visual Studio Code[m
+[32m+[m
+[32m+[m[32m## Technology Used[m
+[32m+[m
+ - HTML[m
+[31m-- ## Learning Outcome[m
+[32m+[m
+[32m+[m[32m## Learning Outcome[m
+ [m
+ This project demonstrates Git installation,[m
+ repository management, branching, merging,[m
+ merge conflict resolution, and GitHub collaboration.[m
+[32m+[m
+ ## Project Status[m
+ [m
+ The Git and GitHub mini-project activities are in progress.[m
+[31m-Edited directly on GitHub for Section 2.3 practice.[m
+[31m-docs(readme): update project description[m
+[32m+[m
+[32m+[m[32mEdited directly on GitHub for Section 2.3 practice.[m
+\ No newline at end of file[m
