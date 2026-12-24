@@ -17,3 +17,11 @@ using Git and GitHub.
 - Git Bash
 - Visual Studio Code
 - HTML
+- ## Learning Outcome
+
+This project demonstrates Git installation,
+repository management, branching, merging,
+merge conflict resolution, and GitHub collaboration.
+## Project Status
+
+The Git and GitHub mini-project activities are in progress.
