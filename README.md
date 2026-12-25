@@ -33,5 +33,8 @@ merge conflict resolution, and GitHub collaboration.
 ## Project Status
 
 The Git and GitHub mini-project activities are in progress.
-
 Edited directly on GitHub for Section 2.3 practice.
+
+
+
+
